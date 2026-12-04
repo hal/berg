@@ -2,6 +2,14 @@
 
 :thumbsup: :tada: Thank you for taking your time to contribute. The main goal of Berg is to have an automated UI test suite for [HAL](https://hal.github.io) a.k.a webconsole for [WildFly Application Server](https://wildfly.org/). Berg is a test suite, that is driven by [Cypress](https://www.cypress.io) framework. Yes, we are integrating the world of dynamically-typed language (JavaScript) into the beatiful statically-typed world of Java. With the use help of TypeScript, we are tried to bridge these two worlds as close as possible. With that in mind, we/me/the author is definitely a wizard in JavaScript/TypeScript world and is definitely welcoming contributions of all kinds to this project :blush:.
 
+## Code of Conduct and legal
+
+We expect all contributors and users to follow our [Code of Conduct](https://github.com/hal/.github/blob/main/CODE_OF_CONDUCT.md) when communicating through project channels. These include, but are not limited to: chat, issues, code. See also the [organization-wide contributing guide](https://github.com/hal/.github/blob/main/CONTRIBUTING.md), the [governance](https://github.com/hal/.github/blob/main/GOVERNANCE.md), and the [security policy](https://github.com/hal/.github/blob/main/SECURITY.md).
+
+All original contributions to HAL are licensed under the [Apache License, version 2.0](https://www.apache.org/licenses/LICENSE-2.0), or, if another license is specified as governing the file or directory being modified, such other license.
+
+All contributions are subject to the [Developer Certificate of Origin (DCO)](https://developercertificate.org/). The DCO text is also included verbatim in the [dco.txt](https://github.com/hal/.github/blob/main/dco.txt) file. By submitting a pull request, you agree to the DCO.
+
 ## Things to know before you start contributing
 
 ### Packages overview
