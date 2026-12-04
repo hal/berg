@@ -6,10 +6,6 @@
   "scripts": {
     "resources": "node dist/index.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://gitlab.hosts.mwqe.eng.bos.redhat.com/spriadka/hal-cypress.git"
-  },
   "author": "spriadka",
   "license": "MIT",
   "dependencies": {
