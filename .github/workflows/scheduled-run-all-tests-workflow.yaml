@@ -25,6 +25,7 @@ jobs:
             "elytron-oidc-client",
             "health",
             "io",
+            "jca",
             "jmx",
             "jpa",
             "jsf",
